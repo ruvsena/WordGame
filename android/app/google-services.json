@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "505992839608",
+    "project_id": "wordgame-8eb5d",
+    "storage_bucket": "wordgame-8eb5d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:505992839608:android:5a83d51ba9ee23ac848f4d",
+        "android_client_info": {
+          "package_name": "com.example.word_game"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsP9bBXVrcNd7AnjSLlMtF5v7Tzz8Ws-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
